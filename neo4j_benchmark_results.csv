@@ -1,0 +1,4 @@
+database,start_node,hop,runs,result_count,min_ms,average_ms,max_ms,throughput_qps
+Neo4j,65696,1-hop,10,30,9.99,39.59,264.09,25.26
+Neo4j,65696,2-hop,10,1202,15.31,56.5,399.31,17.7
+Neo4j,65696,3-hop,10,5091,109.53,206.84,895.25,4.83

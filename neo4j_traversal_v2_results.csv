@@ -1,0 +1,4 @@
+database,hop,start_node_count,warmup_runs,measured_runs_per_node,total_measured_runs,result_count,average_ms,p50_ms,p95_ms,min_ms,max_ms,throughput_qps
+Neo4j,1-hop,10,10,100,1000,1,5.07,4.75,6.85,2.94,31.81,197.33
+Neo4j,2-hop,10,10,100,1000,130,6.5,4.64,19.62,2.93,66.39,153.92
+Neo4j,3-hop,10,10,100,1000,424,200.66,32.9,1537.61,28.09,4051.42,4.98

@@ -1,0 +1,2 @@
+database,workload,start_node_count,warmup_runs,measured_runs_per_node,total_measured_runs,average_ms,p50_ms,p95_ms,min_ms,max_ms,throughput_qps
+CognoDB,point_lookup,10,10,100,1000,317.14,302.73,414.84,266.83,1106.31,3.15

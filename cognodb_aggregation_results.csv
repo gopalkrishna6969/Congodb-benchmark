@@ -1,0 +1,2 @@
+database,workload,warmup_runs,measured_runs,rows_returned,average_ms,p50_ms,p95_ms,min_ms,max_ms,throughput_qps
+CognoDB,aggregation,10,100,12008,9237.91,8236.03,14095.77,6677.71,17294.05,0.11

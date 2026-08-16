@@ -1,0 +1,4 @@
+database,start_node,hop,runs,result_count,min_ms,average_ms,max_ms,throughput_qps
+CognoDB,65696,1-hop,10,30,310.59,319.32,331.82,3.13
+CognoDB,65696,2-hop,10,1202,313.69,325.19,339.57,3.08
+CognoDB,65696,3-hop,10,5091,6927.83,7333.82,7678.89,0.14

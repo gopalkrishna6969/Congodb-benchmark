@@ -1,0 +1,2 @@
+database,workload,start_node_count,warmup_runs,measured_runs_per_node,total_measured_runs,average_ms,p50_ms,p95_ms,min_ms,max_ms,throughput_qps
+Neo4j,point_lookup,10,10,100,1000,3.66,3.34,4.96,2.03,7.16,273.46

@@ -1,0 +1,4 @@
+database,hop,start_node_count,warmup_runs,target_measured_runs_per_node,successful_measurements,failed_measurements,result_count,average_ms,p50_ms,p95_ms,min_ms,max_ms,throughput_qps
+CognoDB,1-hop,10,10,100,1000,0,1,330.81,306.8,469.26,277.49,1930.91,3.02
+CognoDB,2-hop,10,10,100,1000,0,130,320.15,307.24,401.71,285.01,1257.81,3.12
+CognoDB,3-hop,10,10,100,1000,0,424,425.36,327.59,1097.83,289.75,1333.69,2.35
